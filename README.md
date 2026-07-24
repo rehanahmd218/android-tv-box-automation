@@ -6,7 +6,11 @@ A comprehensive, robust GUI application designed for automating Android TV box c
 
 ## 🎥 Video Demo
 
-*(Upload your video demo here)*
+
+
+https://github.com/user-attachments/assets/7c433e0c-b8b6-40f7-a37f-68784668b815
+
+
 
 ---
 
